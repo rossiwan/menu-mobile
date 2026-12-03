@@ -1,0 +1,97 @@
+/* =========================================================================
+   [ส่วนตกแต่งเว็บไซต์ - CSS]
+   แก้ไขสีสัน ฟอนต์ รูปแบบปุ่ม และหน้าต่างป๊อปอัปได้ที่ส่วนนี้
+   ========================================================================= */
+
+/* -------------------------------------------------------------------------
+   1. สีและฟอนต์หลัก (Base Colors & Typography)
+   ------------------------------------------------------------------------- */
+:root {
+    --color-primary: #d9532f;       /* สีส้มอิฐหลักของร้าน */
+    --color-primary-dark: #b83f1e;  /* สีส้มเข้มตอนเอาเมาส์ชี้ */
+    --color-accent: #f59e0b;        /* สีเหลืองทองตกแต่ง */
+    --color-bg-cream: #faf7f2;      /* สีพื้นหลังโทนครีมอุ่น สบายตา */
+    --color-text-dark: #292524;     /* สีตัวอักษรหลัก */
+}
+
+body {
+    /* เรียงลำดับฟอนต์ให้รองรับทั้ง ไทย, อังกฤษ และจีน อย่างสวยงาม */
+    font-family: 'Prompt', 'Noto Sans SC', sans-serif;
+    background-color: var(--color-bg-cream);
+    color: var(--color-text-dark);
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* ซ่อนแถบเลื่อน (Scrollbar) แนวนอนในหมวดหมู่แต่ยังปัดเลื่อนได้ */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* -------------------------------------------------------------------------
+   2. แถบเมนูและปุ่มภาษา (Header & Language Switcher)
+   ------------------------------------------------------------------------- */
+.site-header {
+    background-color: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #fed7aa;
+}
+
+.lang-btn-active {
+    background-color: var(--color-primary);
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(217, 83, 47, 0.35);
+}
+
+.lang-btn-inactive {
+    color: #57534e;
+}
+.lang-btn-inactive:hover {
+    color: var(--color-text-dark);
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* -------------------------------------------------------------------------
+   3. การ์ดเมนูอาหาร (Menu Cards)
+   ------------------------------------------------------------------------- */
+.menu-card {
+    background-color: #ffffff;
+    border-radius: 1.5rem;
+    border: 1px solid rgba(231, 229, 228, 0.9);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.menu-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(41, 37, 36, 0.09);
+}
+
+.menu-card-img {
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.menu-card:hover .menu-card-img {
+    transform: scale(1.06);
+}
+
+/* -------------------------------------------------------------------------
+   4. หน้าต่างป๊อปอัปและการ์ดยื่นให้พนักงาน (Modals & Show-to-Staff Card)
+   ------------------------------------------------------------------------- */
+.option-btn-selected {
+    border-color: var(--color-primary) !important;
+    background-color: #fff7ed !important;
+    box-shadow: 0 0 0 1px var(--color-primary);
+}
+
+@keyframes slideUp {
+    from { transform: translateY(100%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.modal-slide-up {
+    animation: slideUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.modal-fade-in {
+    animation: fadeIn 0.2s ease-out forwards;
+}
