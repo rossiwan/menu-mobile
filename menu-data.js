@@ -1042,7 +1042,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/clear-soup.jpg",
+    "image": "images/clear-soup.JPG",
     "name": {
       "th": "แกงจืดเต้าหู้หมูสับ",
       "en": "Minced Pork & Tofu Clear Soup",
@@ -1144,7 +1144,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/tomkha.jpg",
+    "image": "images/tomkha.JPG",
     "name": {
       "th": "ต้มข่าไก่",
       "en": "Chicken Galangal Coconut Soup (Tom Kha)",
@@ -1833,7 +1833,7 @@ const menuItems = [
     ],
     "hasSpice": false,
     "hasAddon": true,
-    "image": "images/thai-train.jpg",
+    "image": "images/thai-train.JPG",
     "name": {
       "th": "ข้าวผัดรถไฟ",
       "en": "Thai Train-Style Fried Rice",
@@ -2461,7 +2461,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/basil-glass-noodles.JPG",
+    "image": "images/basil-noodles.JPG",
     "name": {
       "th": "ผัดกะเพราวุ้นเส้น",
       "en": "Holy Basil Glass Noodles",
@@ -3229,7 +3229,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/chili-salt.jpg",
+    "image": "images/chili-salt.JPG",
     "name": {
       "th": "คั่วพริกเกลือ",
       "en": "Chili & Salt Stir-Fry",
@@ -4466,7 +4466,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/fermented-pork-egg.jpg",
+    "image": "images/fermented.JPG",
     "name": {
       "th": "แหนมผัดไข่",
       "en": "Stir-Fried Fermented Pork with Egg",
@@ -4713,7 +4713,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/soy-sauce.jpg",
+    "image": "images/soy-sauce.JPG",
     "name": {
       "th": "ผัดซีอิ๊ว",
       "en": "Soy Sauce Stir-Fried Noodles",
@@ -4747,7 +4747,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": false,
     "noteTh": "พิเศษ +20.- ทุกเมนู",
-    "image": "images/dish-58.jpg",
+    "image": "images/fried-egg.JPG",
     "name": {
       "th": "ไข่ดาว",
       "en": "Fried Egg",
@@ -4781,7 +4781,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": false,
     "noteTh": "พิเศษ +20.- ทุกเมนู",
-    "image": "images/dish-59.jpg",
+    "image": "images/kaikhon.jpg",
     "name": {
       "th": "ไข่ข้น",
       "en": "Creamy Egg",
@@ -4815,7 +4815,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": false,
     "noteTh": "พิเศษ +20.- ทุกเมนู",
-    "image": "images/dish-60.jpg",
+    "image": "images/kai-jeow.JPG",
     "name": {
       "th": "ไข่เจียว",
       "en": "Thai Omelette",
