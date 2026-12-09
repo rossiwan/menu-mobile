@@ -3891,8 +3891,8 @@ const menuItems = [
       {
         "id": "v-48-1",
         "th": "ราดหน้าไก่",
-        "en": "ราดหน้าไก่",
-        "cn": "ราดหน้าไก่",
+        "en": "ราดหน้าไก่ (Thai Chicken Gravy Noodles)",
+        "cn": "ราดหน้าไก่ 鸡肉烩面",
         "ricePrice": null,
         "dishPrice": null,
         "singlePrice": 50

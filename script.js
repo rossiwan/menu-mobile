@@ -410,6 +410,43 @@ function getModePrice(dish, mode, variant) {
     return Number(dish.basePrice) || 0;
 }
 
+const meatTranslationsData = [
+    { terms: ['หมูสามชั้น', 'สามชั้น'], en: 'Pork Belly', cn: '五花肉' },
+    { terms: ['หมูกรอบ'], en: 'Crispy Pork', cn: '脆皮猪肉' },
+    { terms: ['หมูชิ้น'], en: 'Sliced Pork', cn: '猪肉片' },
+    { terms: ['หมูสับ'], en: 'Minced Pork', cn: '猪肉末' },
+    { terms: ['หมูยอ'], en: 'Vietnamese Pork Sausage', cn: '越南猪肉肠' },
+    { terms: ['เนื้อไก่', 'ไก่'], en: 'Chicken', cn: '鸡肉' },
+    { terms: ['เนื้อวัว', 'เนื้อ'], en: 'Beef', cn: '牛肉' },
+    { terms: ['กุ้ง'], en: 'Shrimp', cn: '虾' },
+    { terms: ['ปลาหมึก'], en: 'Squid', cn: '鱿鱼' },
+    { terms: ['ปลา'], en: 'Fish', cn: '鱼' },
+    { terms: ['ไส้กรอก'], en: 'Sausage', cn: '香肠' },
+    { terms: ['ทะเล'], en: 'Seafood', cn: '海鲜' },
+    { terms: ['หมู'], en: 'Pork', cn: '猪肉' }
+];
+
+function getVariantMeatTranslation(variant, language = currentLang) {
+    if (language === 'th') return '';
+    const translation = meatTranslationsData.find(entry =>
+        entry.terms.some(term => variant.th.includes(term))
+    );
+    if (!translation) return '';
+
+    const localizedLabel = translation[language];
+    const localizedVariant = variant[language] || variant.th;
+    if (localizedVariant !== variant.th && localizedVariant.toLowerCase().includes(localizedLabel.toLowerCase())) {
+        return '';
+    }
+    return localizedLabel;
+}
+
+function getLocalizedVariantText(variant, language) {
+    const name = variant[language] || variant.th;
+    const meatTranslation = getVariantMeatTranslation(variant, language);
+    return meatTranslation ? `${name} (${meatTranslation})` : name;
+}
+
 function getDishVariants(dish) {
     const splitRules = [
         {
@@ -543,12 +580,16 @@ function renderModalOptions() {
     `).join('');
 
     const variants = getDishVariants(activeDish);
-    document.getElementById('variant-options').innerHTML = variants.map(variant => `
-        <button type="button" onclick="selectVariant('${escapeHtml(variant.id)}')"
-            class="option-btn ${selectedVariant && variant.id === selectedVariant.id ? 'option-btn-selected' : ''} border border-stone-200 rounded-xl p-3 text-left text-sm font-semibold">
-            ${escapeHtml(getLocalizedText(variant))}
-        </button>
-    `).join('');
+    document.getElementById('variant-options').innerHTML = variants.map(variant => {
+        const meatTranslation = getVariantMeatTranslation(variant);
+        return `
+            <button type="button" onclick="selectVariant('${escapeHtml(variant.id)}')"
+                class="option-btn ${selectedVariant && variant.id === selectedVariant.id ? 'option-btn-selected' : ''} border border-stone-200 rounded-xl p-3 text-left text-sm font-semibold">
+                <span class="block">${escapeHtml(getLocalizedText(variant))}</span>
+                ${meatTranslation ? `<span class="block text-xs font-medium text-stone-500 mt-1">${escapeHtml(meatTranslation)}</span>` : ''}
+            </button>
+        `;
+    }).join('');
 
     document.getElementById('preparation-options').innerHTML = getPreparationOptions(activeDish).map(option => `
         <button type="button" onclick="selectPreparation('${option.id}')"
@@ -719,7 +760,7 @@ function getCartTotal() {
 function getCartItemDetails(item, language) {
     const details = [];
     if (item.mode) details.push(item.mode[language] || item.mode.th);
-    if (item.variant) details.push(item.variant[language] || item.variant.th);
+    if (item.variant) details.push(getLocalizedVariantText(item.variant, language));
     if (item.preparation) details.push(item.preparation[language] || item.preparation.th);
     if (item.vegetable) details.push(item.vegetable[language] || item.vegetable.th);
     if (item.spice) details.push(item.spice[language] || item.spice.th);

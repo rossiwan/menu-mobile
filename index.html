@@ -143,8 +143,9 @@
         <div class="bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-3xl overflow-hidden shadow-2xl modal-slide-up max-h-[93vh] flex flex-col">
             <div class="relative h-44 sm:h-52 bg-stone-200 shrink-0">
                 <img id="modal-dish-img" src="" alt="Food" class="w-full h-full object-cover">
-                <button onclick="closeCustomizeModal()" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-black/80 backdrop-blur-xs">
-                    <i data-lucide="x" class="w-5 h-5"></i>
+                <button type="button" onclick="closeCustomizeModal()" aria-label="ปิดหน้าต่างเลือกเมนู" title="ปิด"
+                    class="absolute top-3 right-3 w-11 h-11 rounded-full bg-black/75 text-white flex items-center justify-center hover:bg-black/90 shadow-lg backdrop-blur-xs">
+                    <span aria-hidden="true" class="text-3xl font-bold leading-none">×</span>
                 </button>
                 <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent p-4 text-white">
                     <h3 id="modal-dish-title" class="text-xl font-bold leading-snug">ชื่อเมนู</h3>
@@ -240,9 +241,9 @@
                     <h3 id="cart-title" class="text-xl font-bold text-brand-dark">ตะกร้าของฉัน</h3>
                     <p id="cart-subtitle" class="text-xs text-stone-500 mt-0.5">ตรวจสอบรายการก่อนยื่นให้พนักงาน</p>
                 </div>
-                <button type="button" onclick="closeCartModal()" aria-label="ปิดตะกร้า"
-                    class="w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-700 flex items-center justify-center">
-                    <i data-lucide="x" class="w-5 h-5"></i>
+                <button type="button" onclick="closeCartModal()" aria-label="ปิดตะกร้า" title="ปิด"
+                    class="w-11 h-11 rounded-full bg-brand-orange hover:bg-brand-orangeDark text-white shadow-md flex items-center justify-center">
+                    <span aria-hidden="true" class="text-3xl font-bold leading-none">×</span>
                 </button>
             </div>
             <div id="cart-items-list" class="p-4 sm:p-5 overflow-y-auto space-y-3 flex-1"></div>
@@ -262,6 +263,10 @@
 
     <!-- หน้าต่างขยายการ์ดยื่นให้พนักงานอ่านแบบเต็มจอ -->
     <div id="fullscreen-staff-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-brand-dark/95 backdrop-blur-md p-4">
+        <button type="button" onclick="closeFullscreenStaffCard()" aria-label="ปิดหน้าสรุปอาหาร" title="ปิด"
+            class="absolute top-4 right-4 z-10 w-11 h-11 rounded-full bg-white text-brand-dark hover:bg-stone-200 shadow-lg flex items-center justify-center">
+            <span aria-hidden="true" class="text-3xl font-bold leading-none">×</span>
+        </button>
         <div class="bg-white w-full max-w-xl rounded-3xl p-6 sm:p-8 text-center shadow-2xl border-4 border-brand-orange modal-fade-in">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-100 text-brand-orange font-bold text-xs sm:text-sm mb-4">
                 <span>🍽️</span>
