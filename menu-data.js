@@ -17,7 +17,6 @@ const categoriesData = [
     "th": "เมนูผัดเครื่องแกงใต้",
     "en": "Southern Curry Paste Stir-Fry",
     "cn": "泰南咖喱酱炒菜"
-    ""
   },
   {
     "id": "cat-2",
@@ -350,7 +349,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-1.jpg",
+    "image": "images/southern-curry.JPG",
     "name": {
       "th": "ผัดเครื่องแกงใต้",
       "en": "Southern Curry Paste Stir-Fry",
@@ -480,7 +479,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-2.jpg",
+    "image": "images/red-curry.JPG",
     "name": {
       "th": "ผัดพะแนง",
       "en": "Panang Curry Stir-Fry",
@@ -610,7 +609,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-3.jpg",
+    "image": "images/green-curry.JPG",
     "name": {
       "th": "เขียวหวานแห้ง",
       "en": "Dry Green Curry Stir-Fry",
@@ -740,7 +739,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-4.jpg",
+    "image": "images/khua-kling.JPG",
     "name": {
       "th": "คั่วกลิ้ง",
       "en": "Southern Dry Curry (Khua Kling)",
@@ -1043,7 +1042,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-7.jpg",
+    "image": "images/clear-soup.jpg",
     "name": {
       "th": "แกงจืดเต้าหู้หมูสับ",
       "en": "Minced Pork & Tofu Clear Soup",
@@ -1145,7 +1144,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-10.jpg",
+    "image": "images/tomkha.jpg",
     "name": {
       "th": "ต้มข่าไก่",
       "en": "Chicken Galangal Coconut Soup (Tom Kha)",
@@ -1767,7 +1766,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-17.jpg",
+    "image": "images/yellow-curry.jpg",
     "name": {
       "th": "ผัดผงกะหรี่",
       "en": "Yellow Curry Powder Stir-Fry",
@@ -1834,8 +1833,7 @@ const menuItems = [
     ],
     "hasSpice": false,
     "hasAddon": true,
-    "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-19.jpg",
+    "image": "images/thai-train.jpg",
     "name": {
       "th": "ข้าวผัดรถไฟ",
       "en": "Thai Train-Style Fried Rice",
@@ -2333,7 +2331,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-31.jpg",
+    "image": "images/hongkong-noodles.jpg",
     "name": {
       "th": "ผัดหมี่ฮ่องกง",
       "en": "Hong Kong Fried Noodles",
@@ -2463,7 +2461,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-32.jpg",
+    "image": "images/glass-noodles.jpg",
     "name": {
       "th": "ผัดกะเพราวุ้นเส้น",
       "en": "Holy Basil Glass Noodles",
@@ -2587,7 +2585,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "ลูกค้าโปรดระบุ แห้ง/น้ำ",
-    "image": "images/dish-33.jpg",
+    "image": "images/thai-suki.jpg",
     "name": {
       "th": "สุกี้ (แห้ง / น้ำ)",
       "en": "Thai Sukiyaki (Dry / Soup)",
@@ -2711,7 +2709,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-34.jpg",
+    "image": "images/padthai.jpg",
     "name": {
       "th": "ผัดไท",
       "en": "Pad Thai",
@@ -2971,7 +2969,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-36.jpg",
+    "image": "images/pad-cha.jpg",
     "name": {
       "th": "ผัดฉ่า",
       "en": "Spicy Herb Stir-Fry (Pad Cha)",
@@ -3101,7 +3099,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-37.jpg",
+    "image": "images/shrimp-paste.jpg",
     "name": {
       "th": "ผัดกะปิ",
       "en": "Shrimp Paste Stir-Fry",
@@ -3231,7 +3229,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-38.jpg",
+    "image": "images/chili-salt.jpg",
     "name": {
       "th": "คั่วพริกเกลือ",
       "en": "Chili & Salt Stir-Fry",
@@ -3991,7 +3989,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-48.jpg",
+    "image": "images/rad-na.jpg",
     "name": {
       "th": "ราดหน้า",
       "en": "Noodles in Gravy (Rad Na)",
@@ -4254,7 +4252,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-50.jpg",
+    "image": "images/kai-jeow.jpg",
     "name": {
       "th": "ไข่เจียว",
       "en": "Thai Omelette (Kai Jeow)",
@@ -4468,7 +4466,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-53.jpg",
+    "image": "images/fermented-pork-egg.jpg",
     "name": {
       "th": "แหนมผัดไข่",
       "en": "Stir-Fried Fermented Pork with Egg",
@@ -4591,7 +4589,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-56.jpg",
+    "image": "images/glass-egg.jpg",
     "name": {
       "th": "วุ้นเส้นผัดไข่",
       "en": "Stir-Fried Glass Noodles with Egg",
@@ -4715,7 +4713,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-57.jpg",
+    "image": "images/soy-sauce.jpg",
     "name": {
       "th": "ผัดซีอิ๊ว",
       "en": "Soy Sauce Stir-Fried Noodles",
