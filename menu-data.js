@@ -3989,7 +3989,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/rad-na.jpg",
+    "image": "images/rad-na.JPG",
     "name": {
       "th": "ราดหน้า",
       "en": "Noodles in Gravy (Rad Na)",
