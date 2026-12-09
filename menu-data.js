@@ -4425,7 +4425,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-52.jpg",
+    "image": "images/fried-egg.JPG",
     "name": {
       "th": "ข้าวไข่ดาว 2 ฟอง",
       "en": "2 Fried Eggs on Rice",
@@ -4849,7 +4849,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": false,
     "noteTh": "พิเศษ +20.- ทุกเมนู",
-    "image": "images/dish-61.jpg",
+    "image": "images/rice.jpg",
     "name": {
       "th": "ข้าวเปล่า",
       "en": "Steamed Jasmine Rice",
@@ -4883,7 +4883,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": false,
     "noteTh": "พิเศษ +20.- ทุกเมนู",
-    "image": "images/dish-62.jpg",
+    "image": "images/water.jpg",
     "name": {
       "th": "น้ำเปล่า",
       "en": "Drinking Water",
@@ -4917,7 +4917,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": false,
     "noteTh": "พิเศษ +20.- ทุกเมนู",
-    "image": "images/dish-63.jpg",
+    "image": "images/soft-drink.jpg",
     "name": {
       "th": "น้ำอัดลม",
       "en": "Soft Drink / Soda",
