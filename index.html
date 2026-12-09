@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ครัวตามสั่ง แซ่บเวอร์ | ZabVer Made-to-Order (TH/EN/CN)</title>
+    <title>ครัวครัวบ้านแม่ตามสั่ง| kruebaanmae Made-to-Order (TH/EN/CN)</title>
     
     <!-- โหลด Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     
-    <!-- โหลดฟอนต์: Prompt (ไทย/อังกฤษ) และ Noto Sans SC (จีน) -->
+    <!-- โหลดฟอนต์: Prompt (ไทย/อังกฤษ) และ Noto Sans SC (จีนตัวย่อ) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -22,11 +22,6 @@
 <body class="pb-12">
 
     <!-- =========================================================================
-         [โครงสร้างหน้าเว็บ - HTML]
-         แบ่งออกเป็น 5 หมวดหลักตามลำดับจากบนลงล่างของหน้าจอ
-         ========================================================================= -->
-
-    <!-- =========================================================================
          หมวดที่ 1: แถบหัวเว็บและปุ่มเลือกภาษา (TH / EN / CN)
          ========================================================================= -->
     <header class="site-header sticky top-0 z-40 shadow-xs">
@@ -38,23 +33,19 @@
                 </div>
                 <div class="min-w-0">
                     <h1 id="header-shop-name" class="font-bold text-base sm:text-xl text-brand-dark leading-tight truncate">
-                        ครัวตามสั่ง แซ่บเวอร์
+                        ครัวครัวบ้านแม่ตามสั่ง
                     </h1>
-                    <p id="header-shop-sub" class="text-[11px] sm:text-xs text-brand-orange font-medium truncate">
-                        เมนูดูและยื่นให้พนักงาน • โต๊ะที่ 05
-                    </p>
+                   
                 </div>
             </div>
 
             <!-- กลุ่มปุ่มด้านขวา: ปุ่มเรียกพนักงาน + ปุ่มสลับ 3 ภาษา -->
             <div class="flex items-center gap-1.5 sm:gap-2 ml-auto">
-                <!-- ปุ่มเรียกพนักงาน -->
                 <button onclick="openCallStaffModal(false)" class="bg-amber-100 hover:bg-amber-200 text-brand-dark border border-amber-300 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 shadow-2xs active:scale-95 shrink-0">
                     <span class="text-sm sm:text-base">🔔</span>
                     <span id="header-call-staff-text" class="hidden md:inline">เรียกพนักงาน</span>
                 </button>
 
-                <!-- แถบเลือก 3 ภาษา (TH / EN / CN) -->
                 <div class="flex items-center bg-stone-100 p-1 rounded-xl border border-stone-200" role="group" aria-label="Language Switcher">
                     <button onclick="setLanguage('th')" id="lang-btn-th" class="lang-btn-active px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition-all">
                         TH
@@ -69,7 +60,7 @@
             </div>
         </div>
 
-        <!-- แถบแจ้งเตือนภาษาไทยกำกับ (แสดงอัตโนมัติเมื่อลูกค้าเปลี่ยนเป็น EN / CN) -->
+        <!-- แถบแจ้งเตือนภาษาไทยกำกับ (แสดงเมื่อเลือก EN / CN) -->
         <div id="lang-helper-banner" class="hidden bg-amber-50 border-t border-amber-200/80 px-4 py-1.5 text-center">
             <p id="lang-helper-text" class="text-xs text-amber-900 font-medium flex items-center justify-center gap-1.5">
                 <i data-lucide="info" class="w-3.5 h-3.5 text-brand-orange shrink-0"></i>
@@ -83,23 +74,21 @@
         <div class="bg-gradient-to-r from-brand-dark via-stone-800 to-brand-orangeDark rounded-3xl p-5 sm:p-7 text-white shadow-lg relative overflow-hidden">
             <div class="relative z-10 max-w-2xl">
                 <span id="hero-badge" class="inline-block px-3 py-1 rounded-full bg-brand-gold/20 border border-brand-gold/40 text-brand-gold text-xs font-semibold mb-2">
-                    🔥 ผัดสดใหม่ จานต่อจาน
+                    🔥 ผัดสดใหม่ จานต่อจาน • ราดข้าว &amp; กับข้าว
                 </span>
                 <h2 id="hero-title" class="text-xl sm:text-3xl font-bold mb-1.5 leading-snug">
                     เลือกเมนูที่ชอบ แล้วยื่นหน้าจอให้พนักงานได้เลย
                 </h2>
                 <p id="hero-subtitle" class="text-stone-300 text-xs sm:text-sm mb-4 leading-relaxed">
-                    กดที่เมนูเพื่อเลือกเนื้อสัตว์ ระดับความเผ็ด และสร้างการ์ดภาษาไทยตัวใหญ่สำหรับยื่นให้พนักงานจดออเดอร์
+                    กดที่เมนูเพื่อเลือกราดข้าวหรือกับข้าว เนื้อสัตว์ ระดับความเผ็ด และสร้างการ์ดภาษาไทยตัวใหญ่สำหรับยื่นให้พนักงานจดออเดอร์
                 </p>
                 
-                <!-- ช่องค้นหาเมนู (รองรับทั้ง ไทย อังกฤษ และจีน) -->
                 <div class="relative">
                     <i data-lucide="search" class="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
-                    <input type="text" id="search-input" oninput="handleSearch(this.value)" placeholder="ค้นหาเมนูอาหาร... (เช่น กะเพรา, ข้าวผัด, ต้มยำ)" 
+                    <input type="text" id="search-input" oninput="handleSearch(this.value)" placeholder="ค้นหาเมนูอาหาร... (เช่น กะเพรา, พะแนง, ข้าวผัด, ต้มยำ)" 
                         class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white/95 text-brand-dark placeholder-stone-400 text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold shadow-inner">
                 </div>
             </div>
-            <!-- ไอคอนตกแต่งด้านขวา -->
             <div class="hidden sm:flex absolute right-6 bottom-0 top-0 items-center opacity-15 pointer-events-none">
                 <i data-lucide="utensils" class="w-40 h-40 text-brand-gold"></i>
             </div>
@@ -112,9 +101,7 @@
          ========================================================================= -->
     <nav class="sticky top-[60px] sm:top-[65px] z-30 bg-brand-cream/95 backdrop-blur-sm py-3 border-b border-stone-200/70">
         <div class="max-w-6xl mx-auto px-4">
-            <div id="category-container" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
-                <!-- ปุ่มหมวดหมู่จะถูกสร้างอัตโนมัติจาก script.js -->
-            </div>
+            <div id="category-container" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
         </div>
     </nav>
 
@@ -128,15 +115,11 @@
                 <h3 id="current-category-title" class="text-lg sm:text-xl font-bold text-brand-dark">ทั้งหมด</h3>
                 <p id="current-category-th" class="text-xs text-brand-orange font-medium hidden">ทั้งหมด</p>
             </div>
-            <span id="menu-count" class="text-xs font-semibold px-3 py-1 rounded-full bg-stone-200/80 text-stone-700">12 รายการ</span>
+            <span id="menu-count" class="text-xs font-semibold px-3 py-1 rounded-full bg-stone-200/80 text-stone-700">0 หมวด</span>
         </div>
 
-        <!-- กริดแสดงการ์ดเมนูอาหาร -->
-        <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-            <!-- การ์ดอาหารแต่ละจานจะถูกสร้างจาก script.js -->
-        </div>
+        <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6"></div>
 
-        <!-- แสดงเมื่อค้นหาไม่พบเมนู -->
         <div id="empty-state" class="hidden text-center py-16 bg-white rounded-3xl border border-stone-100 shadow-xs mt-4">
             <div class="w-16 h-16 bg-stone-100 rounded-full flex items-center justify-center mx-auto mb-3 text-stone-400">
                 <i data-lucide="search-x" class="w-8 h-8"></i>
@@ -146,13 +129,18 @@
         </div>
     </main>
 
+    <button id="open-cart-button" type="button" onclick="openCartModal()" hidden
+        class="fixed bottom-4 right-4 z-40 bg-brand-orange hover:bg-brand-orangeDark text-white font-bold px-5 py-3.5 rounded-2xl shadow-xl flex items-center gap-2 active:scale-95 transition-all">
+        <i data-lucide="shopping-basket" class="w-5 h-5"></i>
+        <span id="cart-button-text">ตะกร้า</span>
+        <span id="cart-item-count" class="min-w-6 h-6 px-1 rounded-full bg-white text-brand-orange text-xs flex items-center justify-center">0</span>
+    </button>
 
     <!-- =========================================================================
-         หมวดที่ 4: หน้าต่างเลือกสเปกเมนูและการ์ดยื่นให้พนักงาน (Customize & Show-to-Staff Modal)
+         หมวดที่ 4: หน้าต่างเลือกสเปกเมนูและการ์ดยื่นให้พนักงาน
          ========================================================================= -->
     <div id="customize-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/65 backdrop-blur-xs p-0 sm:p-4">
         <div class="bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-3xl overflow-hidden shadow-2xl modal-slide-up max-h-[93vh] flex flex-col">
-            <!-- รูปภาพส่วนหัวป๊อปอัป -->
             <div class="relative h-44 sm:h-52 bg-stone-200 shrink-0">
                 <img id="modal-dish-img" src="" alt="Food" class="w-full h-full object-cover">
                 <button onclick="closeCustomizeModal()" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-black/80 backdrop-blur-xs">
@@ -164,17 +152,32 @@
                 </div>
             </div>
 
-            <!-- ตัวเลือกปรับแต่งสเปกอาหาร -->
             <div class="p-4 sm:p-5 overflow-y-auto space-y-4 flex-1">
                 <p id="modal-dish-desc" class="text-xs sm:text-sm text-stone-600 leading-relaxed"></p>
 
-                <!-- 1. เลือกเนื้อสัตว์ -->
-                <div id="meat-selection-group">
+                <!-- 0. เลือกรูปแบบ: ราดข้าว / กับข้าว -->
+                <div id="mode-selection-group">
+                    <label id="label-mode" class="block font-bold text-sm text-brand-dark mb-2">เลือกรูปแบบ (ราดข้าว / กับข้าว)</label>
+                    <div id="mode-options" class="grid grid-cols-2 gap-2"></div>
+                </div>
+
+                <!-- 1. เลือกเนื้อสัตว์ / ตัวเลือกตามเมนู -->
+                <div id="variant-selection-group">
                     <div class="flex items-center justify-between mb-2">
-                        <label id="label-meat" class="font-bold text-sm text-brand-dark">เลือกเนื้อสัตว์</label>
-                        <span id="badge-required" class="text-[11px] bg-orange-100 text-brand-orange px-2 py-0.5 rounded-full font-semibold">เลือกได้</span>
+                        <label id="label-variant" class="font-bold text-sm text-brand-dark">เลือกเนื้อสัตว์ / รายการ</label>
+                        <span id="badge-required" class="text-[11px] bg-orange-100 text-brand-orange px-2 py-0.5 rounded-full font-semibold">ราคาตามเมนู</span>
                     </div>
-                    <div id="meat-options" class="grid grid-cols-2 gap-2"></div>
+                    <div id="variant-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2 max-h-48 overflow-y-auto pr-1"></div>
+                </div>
+
+                <div id="preparation-selection-group">
+                    <label id="label-preparation" class="block font-bold text-sm text-brand-dark mb-2">เลือกรูปแบบผัด</label>
+                    <div id="preparation-options" class="grid grid-cols-1 sm:grid-cols-3 gap-2"></div>
+                </div>
+
+                <div id="vegetable-selection-group">
+                    <label id="label-vegetable" class="block font-bold text-sm text-brand-dark mb-2">เลือกผัก</label>
+                    <div id="vegetable-options" class="grid grid-cols-1 sm:grid-cols-3 gap-2"></div>
                 </div>
 
                 <!-- 2. เลือกระดับความเผ็ด -->
@@ -196,7 +199,7 @@
                         class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-sm focus:outline-none focus:border-brand-orange">
                 </div>
 
-                <!-- การ์ดยื่นให้พนักงานดู (Show to Staff Card) สีตัดกันชัดเจน ตัวใหญ่ -->
+                <!-- การ์ดยื่นให้พนักงานดู (Show to Staff Card) -->
                 <div class="bg-amber-50 border-2 border-brand-orange rounded-2xl p-4 shadow-sm">
                     <div class="flex items-center justify-between border-b border-dashed border-amber-300 pb-2 mb-2.5 gap-2">
                         <span id="staff-card-badge" class="text-xs font-bold text-brand-orange flex items-center gap-1">
@@ -209,25 +212,19 @@
                         </button>
                     </div>
                     
-                    <!-- ประโยคภาษาไทยตัวใหญ่สำหรับพนักงานอ่าน -->
-                    <p id="live-thai-summary" class="text-lg sm:text-xl font-bold text-brand-dark leading-snug">
-                        ผัดกะเพรา (ราดข้าว) • หมูสับ • เผ็ดกลาง
-                    </p>
-                    <p id="live-thai-note" class="hidden text-xs sm:text-sm font-bold text-red-600 mt-1.5">
-                        ⚠️ หมายเหตุ: -
-                    </p>
+                    <p id="live-thai-summary" class="text-lg sm:text-xl font-bold text-brand-dark leading-snug"></p>
+                    <p id="live-thai-note" class="hidden text-xs sm:text-sm font-bold text-red-600 mt-1.5"></p>
                     <div class="mt-2.5 pt-2 border-t border-amber-200/80 flex items-center justify-between">
                         <span id="est-price-label" class="text-xs text-stone-600 font-medium">ราคาประเมินโดยประมาณ</span>
-                        <span id="modal-total-price" class="text-xl font-bold text-brand-orange">฿60</span>
+                        <span id="modal-total-price" class="text-xl font-bold text-brand-orange">฿50</span>
                     </div>
                 </div>
             </div>
 
-            <!-- ปุ่มด้านล่างป๊อปอัป: เรียกพนักงาน และ ปิด -->
             <div class="p-4 bg-stone-50 border-t border-stone-200 flex items-center justify-between gap-2.5 shrink-0">
-                <button onclick="openCallStaffModal(true)" class="flex-1 bg-brand-orange hover:bg-brand-orangeDark text-white font-bold py-3 px-4 rounded-xl shadow-md flex items-center justify-center gap-2 transition-all active:scale-[0.98] text-xs sm:text-sm">
-                    <span>🔔</span>
-                    <span id="btn-modal-call-staff">เรียกพนักงาน</span>
+                <button onclick="addActiveDishToCart()" class="flex-1 bg-brand-orange hover:bg-brand-orangeDark text-white font-bold py-3 px-4 rounded-xl shadow-md flex items-center justify-center gap-2 transition-all active:scale-[0.98] text-xs sm:text-sm">
+                    <i data-lucide="shopping-basket" class="w-4 h-4"></i>
+                    <span id="btn-add-to-cart">เพิ่มลงตะกร้า</span>
                 </button>
                 <button onclick="closeCustomizeModal()" id="btn-modal-close" class="px-4 py-3 rounded-xl bg-white border border-stone-300 hover:bg-stone-100 text-stone-700 font-bold text-xs sm:text-sm">
                     ปิด
@@ -236,7 +233,34 @@
         </div>
     </div>
 
-    <!-- หน้าต่างขยายการ์ดยื่นให้พนักงานอ่านแบบเต็มจอ (Fullscreen Show-to-Staff View) -->
+    <div id="cart-modal" class="fixed inset-0 z-[55] hidden items-end sm:items-center justify-center bg-black/65 backdrop-blur-xs p-0 sm:p-4">
+        <div class="bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-3xl overflow-hidden shadow-2xl max-h-[90vh] flex flex-col">
+            <div class="p-4 sm:p-5 border-b border-stone-200 flex items-center justify-between">
+                <div>
+                    <h3 id="cart-title" class="text-xl font-bold text-brand-dark">ตะกร้าของฉัน</h3>
+                    <p id="cart-subtitle" class="text-xs text-stone-500 mt-0.5">ตรวจสอบรายการก่อนยื่นให้พนักงาน</p>
+                </div>
+                <button type="button" onclick="closeCartModal()" aria-label="ปิดตะกร้า"
+                    class="w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-700 flex items-center justify-center">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div id="cart-items-list" class="p-4 sm:p-5 overflow-y-auto space-y-3 flex-1"></div>
+            <div class="p-4 bg-stone-50 border-t border-stone-200">
+                <div class="flex items-center justify-between mb-3">
+                    <span id="cart-total-label" class="font-bold text-brand-dark">รวมทั้งหมด</span>
+                    <span id="cart-total-price" class="text-xl font-bold text-brand-orange">฿0</span>
+                </div>
+                <button id="show-cart-to-staff" type="button" onclick="showCartToStaff()"
+                    class="w-full bg-brand-orange hover:bg-brand-orangeDark disabled:bg-stone-300 disabled:cursor-not-allowed text-white font-bold py-3.5 px-4 rounded-xl shadow-md flex items-center justify-center gap-2">
+                    <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                    <span id="show-cart-to-staff-text">แสดงรายการให้พนักงาน</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- หน้าต่างขยายการ์ดยื่นให้พนักงานอ่านแบบเต็มจอ -->
     <div id="fullscreen-staff-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-brand-dark/95 backdrop-blur-md p-4">
         <div class="bg-white w-full max-w-xl rounded-3xl p-6 sm:p-8 text-center shadow-2xl border-4 border-brand-orange modal-fade-in">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-100 text-brand-orange font-bold text-xs sm:text-sm mb-4">
@@ -244,15 +268,11 @@
                 <span>รายการอาหารสำหรับพนักงาน / ครัว (โต๊ะ 05)</span>
             </div>
             
-            <p id="fullscreen-thai-text" class="text-2xl sm:text-4xl font-bold text-brand-dark leading-relaxed my-4">
-                ผัดกะเพรา (ราดข้าว) • หมูกรอบ • เผ็ดน้อย + เพิ่มไข่ดาว
-            </p>
-
-            <p id="fullscreen-thai-note" class="hidden text-base sm:text-xl font-bold text-red-600 bg-red-50 border border-red-200 rounded-2xl p-3 mb-4">
-            </p>
+            <div id="fullscreen-thai-text" class="text-left text-lg sm:text-2xl font-bold text-brand-dark leading-relaxed whitespace-pre-line my-4"></div>
+            <p id="fullscreen-thai-note" class="hidden text-base sm:text-xl font-bold text-red-600 bg-red-50 border border-red-200 rounded-2xl p-3 mb-4"></p>
 
             <div class="text-xl sm:text-2xl font-bold text-brand-orange mb-6">
-                ราคาประเมิน: <span id="fullscreen-thai-price">฿85</span>
+                ราคาประเมิน: <span id="fullscreen-thai-price">฿50</span>
             </div>
 
             <div class="flex flex-col sm:flex-row gap-3">
@@ -269,7 +289,7 @@
 
 
     <!-- =========================================================================
-         หมวดที่ 5: หน้าต่างแจ้งเตือนเรียกพนักงาน (Call Staff Notification Modal)
+         หมวดที่ 5: หน้าต่างแจ้งเตือนเรียกพนักงาน
          ========================================================================= -->
     <div id="call-staff-modal" class="fixed inset-0 z-[70] hidden items-center justify-center bg-black/75 backdrop-blur-xs p-4">
         <div class="bg-white w-full max-w-md rounded-3xl overflow-hidden shadow-2xl modal-fade-in text-center">
@@ -291,7 +311,7 @@
                     <p class="text-2xl font-bold text-brand-dark mt-1">📍 โต๊ะที่ 05 ต้องการสั่งอาหาร</p>
                     <div id="call-staff-dish-box" class="hidden mt-3 pt-3 border-t border-dashed border-stone-300 text-left">
                         <span class="text-xs font-bold text-brand-orange block mb-0.5">รายการที่ลูกค้าเลือก:</span>
-                        <p id="call-staff-dish-text" class="text-base sm:text-lg font-bold text-brand-dark leading-snug"></p>
+                        <p id="call-staff-dish-text" class="text-base sm:text-lg font-bold text-brand-dark leading-snug whitespace-pre-line"></p>
                     </div>
                 </div>
 
@@ -302,7 +322,8 @@
         </div>
     </div>
 
-    <!-- เชื่อมต่อไฟล์ข้อมูลและการทำงาน (JavaScript) -->
+    <!-- โหลดข้อมูลเมนูจาก menu-data.js ก่อน script.js -->
+    <script src="menu-data.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
