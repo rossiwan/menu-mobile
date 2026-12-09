@@ -349,7 +349,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/southern-curry.JPG",
+    "image": "images/southern-paste.jpg",
     "name": {
       "th": "ผัดเครื่องแกงใต้",
       "en": "Southern Curry Paste Stir-Fry",
@@ -2461,7 +2461,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/glass-noodles.jpg",
+    "image": "images/basil-glass-noodles.JPG",
     "name": {
       "th": "ผัดกะเพราวุ้นเส้น",
       "en": "Holy Basil Glass Noodles",
@@ -2585,7 +2585,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "ลูกค้าโปรดระบุ แห้ง/น้ำ",
-    "image": "images/thai-suki.jpg",
+    "image": "images/thai-suki.JPG",
     "name": {
       "th": "สุกี้ (แห้ง / น้ำ)",
       "en": "Thai Sukiyaki (Dry / Soup)",
@@ -2969,7 +2969,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/pad-cha.jpg",
+    "image": "images/pad-cha.JPG",
     "name": {
       "th": "ผัดฉ่า",
       "en": "Spicy Herb Stir-Fry (Pad Cha)",
@@ -3099,7 +3099,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/shrimp-paste.jpg",
+    "image": "images/shrimp-paste.JPG",
     "name": {
       "th": "ผัดกะปิ",
       "en": "Shrimp Paste Stir-Fry",
@@ -4252,7 +4252,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/kai-jeow.jpg",
+    "image": "images/kai-jeow.JPG",
     "name": {
       "th": "ไข่เจียว",
       "en": "Thai Omelette (Kai Jeow)",
@@ -4391,7 +4391,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-51.jpg",
+    "image": "images/kaikhon.jpg",
     "name": {
       "th": "ไข่ข้น",
       "en": "Creamy Soft Omelette (Kai Khon)",
