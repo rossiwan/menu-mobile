@@ -17,6 +17,7 @@ const categoriesData = [
     "th": "เมนูผัดเครื่องแกงใต้",
     "en": "Southern Curry Paste Stir-Fry",
     "cn": "泰南咖喱酱炒菜"
+    ""
   },
   {
     "id": "cat-2",
@@ -869,7 +870,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-5.jpg",
+    "image": "images/padkrapao.jpg",
     "name": {
       "th": "ผัดกะเพรา",
       "en": "Holy Basil Stir-Fry (Pad Kra Pao)",
