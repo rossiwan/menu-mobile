@@ -1076,7 +1076,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-8.jpg",
+    "image": "images/tomyakai.jpg",
     "name": {
       "th": "ต้มยำไก่",
       "en": "Chicken Tom Yum Soup",
@@ -1110,7 +1110,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-9.jpg",
+    "image": "images/tomyakai.jpg",
     "name": {
       "th": "ต้มยำเต้าหู้หมูสับ (น้ำใส / น้ำข้น)",
       "en": "Minced Pork & Tofu Tom Yum (Clear/Creamy)",
@@ -1376,7 +1376,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/คั่วพริกแห้ง.jpg",
+    "image": "images/คั่วพริกแห้ง.png",
     "name": {
       "th": "คั่วพริกแห้ง",
       "en": "Dry Chili Stir-Fry",
@@ -1800,7 +1800,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-18.jpg",
+    "image": "images/ข้าวผัดไข่.jpg",
     "name": {
       "th": "ข้าวผัดไข่",
       "en": "Egg Fried Rice",
@@ -4113,7 +4113,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "ผัดน้ำมันหอย / ผัดกะเพรา / | ผัดผงกะหรี่ +10.- / ผัดน้ำพริกเผา +10.- / ผัดต้มยำ +10.-",
-    "image": "images/dish-49.jpg",
+    "image": "images/ผัดม่ามา.JPG",
     "name": {
       "th": "ผัดมาม่า",
       "en": "Stir-Fried Instant Noodles",
@@ -4425,7 +4425,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/fried-egg.JPG",
+    "image": "images/ข้าวไข่ดาว.jpg",
     "name": {
       "th": "ข้าวไข่ดาว 2 ฟอง",
       "en": "2 Fried Eggs on Rice",
