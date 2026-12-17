@@ -479,7 +479,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/red-curry.JPG",
+    "image": "images/พะแนง.png",
     "name": {
       "th": "ผัดพะแนง",
       "en": "Panang Curry Stir-Fry",
@@ -1008,7 +1008,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "เลือกผัก ; ผักกาดขาว / คะน้า / ผักบุ้ง",
-    "image": "images/dish-6.jpg",
+    "image": "images/ผัดผัก.png",
     "name": {
       "th": "ผัดผัก",
       "en": "Stir-Fried Vegetables",
@@ -1178,7 +1178,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-11.jpg",
+    "image": "images/tomyakai.jpg",
     "name": {
       "th": "ต้มยำกุ้ง (น้ำใส / น้ำข้น)",
       "en": "Shrimp Tom Yum Soup (Clear/Creamy)",
@@ -1212,7 +1212,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-12.jpg",
+    "image": "images/tomyakai.jpg",
     "name": {
       "th": "ต้มยำทะเล (น้ำใส / น้ำข้น)",
       "en": "Seafood Tom Yum Soup (Clear/Creamy)",
@@ -1246,7 +1246,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-13.jpg",
+    "image": "images/แกงป่า.jpeg",
     "name": {
       "th": "แกงป่า หมู / ไก่",
       "en": "Spicy Jungle Curry (Pork / Chicken)",
@@ -1376,7 +1376,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-14.jpg",
+    "image": "images/คั่วพริกแห้ง.jpg",
     "name": {
       "th": "คั่วพริกแห้ง",
       "en": "Dry Chili Stir-Fry",
@@ -1506,7 +1506,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-15.jpg",
+    "image": "images/garil.png",
     "name": {
       "th": "ทอดกระเทียม",
       "en": "Garlic & Pepper Stir-Fry",
@@ -1636,7 +1636,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-16.jpg",
+    "image": "images/เม็ดมะม่วง.png",
     "name": {
       "th": "ผัดเม็ดมะม่วง",
       "en": "Cashew Nut Stir-Fry",
@@ -1867,7 +1867,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-20.jpg",
+    "image": "images/ข้าวผัด.jpg",
     "name": {
       "th": "ข้าวผัดไก่",
       "en": "Chicken Fried Rice",
@@ -1901,7 +1901,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-21.jpg",
+    "image": "images/ข้าวผัด.jpg",
     "name": {
       "th": "ข้าวผัดหมูชิ้น / หมูสับ",
       "en": "Sliced/Minced Pork Fried Rice",
@@ -1935,7 +1935,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-22.jpg",
+    "image": "images/ข้าวผัด.jpg",
     "name": {
       "th": "ข้าวผัดหมูยอ",
       "en": "Moo Yor Sausage Fried Rice",
@@ -1969,7 +1969,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-23.jpg",
+    "image": "images/แหนม.jpg",
     "name": {
       "th": "ข้าวผัดแหนม",
       "en": "Fermented Pork Fried Rice",
@@ -2003,7 +2003,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-24.jpg",
+    "image": "images/ไส้กรอก.png",
     "name": {
       "th": "ข้าวผัดไส้กรอก",
       "en": "Sausage Fried Rice",
@@ -2037,7 +2037,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-25.jpg",
+    "image": "images/กุนเชียง.jpg",
     "name": {
       "th": "ข้าวผัดกุนเชียง",
       "en": "Chinese Sausage Fried Rice",
@@ -2071,7 +2071,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-26.jpg",
+    "image": "images/ข้าวผัด.jpg",
     "name": {
       "th": "ข้าวผัดเนื้อ",
       "en": "Beef Fried Rice",
@@ -2105,7 +2105,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-27.jpg",
+    "image": "images/ข้าวผัด.jpg",
     "name": {
       "th": "ข้าวผัดหมูกรอบ / สามชั้น",
       "en": "Crispy Pork Fried Rice",
@@ -2139,7 +2139,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-28.jpg",
+    "image": "images/ข้าวผัด.jpg",
     "name": {
       "th": "ข้าวผัดกุ้ง",
       "en": "Shrimp Fried Rice",
@@ -2173,7 +2173,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-29.jpg",
+    "image": "images/ข้าวผัด.jpg",
     "name": {
       "th": "ข้าวผัดปลาหมึก",
       "en": "Squid Fried Rice",
@@ -2207,7 +2207,7 @@ const menuItems = [
     "hasSpice": false,
     "hasAddon": true,
     "noteTh": "ผัดต้มยำ +10.- พริกเผา +10.-",
-    "image": "images/dish-30.jpg",
+    "image": "images/ข้าวผัด.jpg",
     "name": {
       "th": "ข้าวผัดทะเล",
       "en": "Seafood Fried Rice",
@@ -2839,7 +2839,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "ทางร้าน ใส่ ต้นหอม หอมใหญ่ พริกแห้ง",
-    "image": "images/dish-35.jpg",
+    "image": "images/หม่าล่า.jpg",
     "name": {
       "th": "ผัดหมาล่า",
       "en": "Mala Spicy Stir-Fry",
@@ -3359,7 +3359,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-39.jpg",
+    "image": "images/ผัดพริกเผา.png",
     "name": {
       "th": "ผัดพริกเผา",
       "en": "Roasted Chili Paste Stir-Fry",
@@ -3489,7 +3489,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "",
-    "image": "images/dish-40.jpg",
+    "image": "images/ต้มยำแห้ง.jpg",
     "name": {
       "th": "ผัดต้มยำแห้ง",
       "en": "Dry Tom Yum Stir-Fry",
@@ -3619,7 +3619,7 @@ const menuItems = [
     "hasSpice": true,
     "hasAddon": true,
     "noteTh": "ทางร้าน ใส่ เห็ด และ ต้นหอม",
-    "image": "images/dish-41.jpg",
+    "image": "images/ผัดน้ำมันหอย.jpg",
     "name": {
       "th": "ผัดน้ำมันหอย",
       "en": "Oyster Sauce Stir-Fry",
